@@ -1,0 +1,43 @@
+{
+  "grupos": [
+    {
+      "categoria": "Filmes",
+      "itens": [
+        {
+          "titulo": "Duna: Parte Dois",
+          "imagem": "https://media.themoviedb.org/t/p/w300_and_h450_face/8LJJjLjAzAwXS40S5mx79PJ2jSs.jpg"
+        },
+        {
+          "titulo": "Através do Aranhaverso",
+          "imagem": "https://media.themoviedb.org/t/p/w300_and_h450_face/fBS6y0LYX4kU6pPSBYMdQy6SIHX.jpg"
+        }
+      ]
+    },
+    {
+      "categoria": "Séries",
+      "itens": [
+        {
+          "titulo": "Stranger Things",
+          "imagem": "https://media.themoviedb.org/t/p/w300_and_h450_face/twfKp60THrcOIep9sjHODOOfO8d.jpg"
+        },
+        {
+          "titulo": "Bridgerton",
+          "imagem": "https://media.themoviedb.org/t/p/w300_and_h450_face/vKJM7jqmRdN39suCz0XFLF2fNki.jpg"
+        }
+      ]
+    },
+    {
+      "categoria": "Animes",
+      "itens": [
+        {
+          "titulo": "One Piece",
+          "imagem": "https://media.themoviedb.org/t/p/w300_and_h450_face/9ltisibeD4gzqjM1AzmQwCdyirQ.jpg"
+        },
+        {
+          "titulo": "Jujutsu Kaisen",
+          "imagem": "https://media.themoviedb.org/t/p/w300_and_h450_face/8R1mMSC1gX1cg5ed7ns49JOEqw3.jpg"
+        }
+      ]
+    }
+  ]
+}
