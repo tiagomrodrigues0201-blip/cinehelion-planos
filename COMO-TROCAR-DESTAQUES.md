@@ -1,19 +1,15 @@
-# Como trocar as imagens da capa
+Claro. Pense no **link da imagem** como o endereço de uma foto na internet. Você não precisa salvar a foto no computador.
 
-## Troca rápida
+1. Abra [TMDB](https://www.themoviedb.org/) e procure o filme, série ou anime.
+2. Na página dele, clique com o botão direito em cima do pôster e escolha **Copiar endereço da imagem**. No celular, toque e segure o pôster e escolha **Copiar endereço da imagem**.
+3. Abra o [arquivo de destaques](https://github.com/tiagomrodrigues0201-blip/cinehelion-planos/edit/main/destaques.json). No cartão que quer mudar, substitua o texto de `titulo` pelo nome novo e o endereço depois de `imagem` pelo link copiado. **Deixe as aspas no lugar.**
+4. Clique em **Commit changes** para salvar. O site atualiza sozinho depois que a Vercel publicar a mudança.
 
-1. Abra o arquivo `destaques.json` neste link: https://github.com/tiagomrodrigues0201-blip/cinehelion-planos/edit/main/destaques.json
-2. Se o GitHub pedir, entre na sua conta.
-3. Em cada cartão, troque `titulo` pelo nome novo e `imagem` pelo endereço direto do pôster.
-4. Para copiar o endereço, abra a página da obra no TMDB, clique com o botão direito no pôster e escolha **Copiar endereço da imagem**.
-5. Clique em **Commit changes** e confirme. A Vercel publica a mudança automaticamente; depois atualize o site.
+Por exemplo:
 
-## Regras para o arquivo
+```json
+"titulo": "Minha série nova",
+"imagem": "COLE O LINK DA IMAGEM AQUI"
+```
 
-- Mantenha as aspas e as vírgulas.
-- Não altere os nomes `categoria`, `itens`, `titulo` e `imagem`.
-- Para trocar um cartão, edite só o título e o endereço da imagem daquele cartão.
-- Para adicionar um cartão, copie um bloco `{ "titulo": "...", "imagem": "..." }` e cole dentro de `itens`, separando os blocos com vírgula.
-- Para mudar o nome da faixa, edite `categoria`.
-
-O site lê esse arquivo e monta os cartões. Não precisa editar o HTML nem usar o ChatGPT.
+O endereço copiado costuma começar com `https://media.themoviedb.org/`.
